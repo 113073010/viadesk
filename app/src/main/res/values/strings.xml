@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_acc_desc">ViaDesk 用无障碍权限在安卓 10 及以上从后台拉起「开机自启应用」。只用于发起启动，不读取屏幕内容。</string>
+</resources>
